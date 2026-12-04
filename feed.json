@@ -1,0 +1,112 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "The Name's The Thing",
+  "home_page_url": "https://some-rando-dev.github.io",
+  "feed_url": "https://some-rando-dev.github.io/feed.json",
+  "items": [
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-06bbd4f8d6fa/",
+      "url": "https://some-rando-dev.github.io/posts/p-06bbd4f8d6fa/",
+      "content_text": "Now that I've spent the money ($20 in tokens) and invested the time (8-10 hours) to have a working blog just the way I want it and with a digital assistant to send my posts to, the rest is [bookkeeping](https://thefactbase.com/bookkeeper-and-bookkeeping-are-the-only-2-words-in-the-english-language-with-three-consecutive-double-letters/).\n\n[Meatspace](https://www.howtogeek.com/726083/what-does-meatspace-mean/). The final frontier.",
+      "content_html": "<p>Now that I’ve spent the money ($20 in tokens) and invested the time (8-10 hours) to have a working blog just the way I want it and with a digital assistant to send my posts to, the rest is <a href=\"https://thefactbase.com/bookkeeper-and-bookkeeping-are-the-only-2-words-in-the-english-language-with-three-consecutive-double-letters/\">bookkeeping</a>.</p>\n<p><a href=\"https://www.howtogeek.com/726083/what-does-meatspace-mean/\">Meatspace</a>. The final frontier.</p>",
+      "date_published": "2026-12-04T23:00:00.000Z",
+      "tags": [
+        "meta"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-29ab7fb1ce64/",
+      "url": "https://some-rando-dev.github.io/posts/p-29ab7fb1ce64/",
+      "content_text": "Friday!\n\nWhat is even my life now.\n\nI'm a formerly crazy person who's no longer a code craftsman.\n\nI'm still worth the money they pay me... (more than, seize the means of production)\n\nBut hot damn does it feel like I do nothing of substance at work anymore. Throws me for a fucking loop when I'm off the clock.\n\nSetting this blog up was me trying to remember what grinding feels like.\n\nWriting it helps me not have my idle hands turn to sin, crime, and [insurrection](https://www.youtube.com/watch?v=kvmasW_glUQ) out of boredom.\n\nOm mani padme hum and all that",
+      "content_html": "<p>Friday!</p>\n<p>What is even my life now.</p>\n<p>I’m a formerly crazy person who’s no longer a code craftsman.</p>\n<p>I’m still worth the money they pay me… (more than, seize the means of production)</p>\n<p>But hot damn does it feel like I do nothing of substance at work anymore. Throws me for a fucking loop when I’m off the clock.</p>\n<p>Setting this blog up was me trying to remember what grinding feels like.</p>\n<p>Writing it helps me not have my idle hands turn to sin, crime, and <a href=\"https://www.youtube.com/watch?v=kvmasW_glUQ\">insurrection</a> out of boredom.</p>\n<p>Om mani padme hum and all that</p>",
+      "date_published": "2026-12-04T11:00:00.000Z",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-41769d83665e/",
+      "url": "https://some-rando-dev.github.io/posts/p-41769d83665e/",
+      "content_text": "You know the annotated music website Genius?\n\nIt was originally RapGenius.\n\nAs a genius, I find this scenario [a little bit racist](https://youtu.be/RovF1zsDoeM?is=6PTX1D70QvnDgtus).",
+      "content_html": "<p>You know the annotated music website Genius?</p>\n<p>It was originally RapGenius.</p>\n<p>As a genius, I find this scenario <a href=\"https://youtu.be/RovF1zsDoeM?is=6PTX1D70QvnDgtus\">a little bit racist</a>.</p>",
+      "date_published": "2026-12-03T23:00:00.000Z",
+      "tags": [
+        "music",
+        "racism"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-7872a5d73135/",
+      "url": "https://some-rando-dev.github.io/posts/p-7872a5d73135/",
+      "content_text": "Dare to be cringe.",
+      "content_html": "<p>Dare to be cringe.</p>",
+      "date_published": "2026-12-03T11:00:00.000Z"
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-be902518cf12/",
+      "url": "https://some-rando-dev.github.io/posts/p-be902518cf12/",
+      "content_text": "How I write is a choice.\n\nMy natural writing style generally makes people go, \"Is that AI?\"\n\nFor this blog, I choose to write tersely on weekdays, and let my hair down a little on Saturdays.\n\n(On Sundays, I rest.)",
+      "content_html": "<p>How I write is a choice.</p>\n<p>My natural writing style generally makes people go, “Is that AI?”</p>\n<p>For this blog, I choose to write tersely on weekdays, and let my hair down a little on Saturdays.</p>\n<p>(On Sundays, I rest.)</p>",
+      "date_published": "2026-12-02T23:00:00.000Z",
+      "tags": [
+        "meta",
+        "writing"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-4beb5eacf2f2/",
+      "url": "https://some-rando-dev.github.io/posts/p-4beb5eacf2f2/",
+      "content_text": "What to do about misattributed quotes? \n\n- \"May you live in interesting times\"\n- \"First they ignore you, then they laugh at you, then they fight you, then you win\"\n- \"Insanity is doing the same thing over and over and expecting different results\"\n- \"Military genius is the man who can do the average thing when everyone else is losing his mind\"\n- \"The only thing necessary for the triumph of evil is for good men to do nothing\"\n- \"If you’re going through hell, keep going\"\n- \"There are two wolves\"\n- \"Elementary, my dear Watson\"\n\nI, at least, am sensitive to these things.",
+      "content_html": "<p>What to do about misattributed quotes?</p>\n<ul>\n<li>“May you live in interesting times”</li>\n<li>“First they ignore you, then they laugh at you, then they fight you, then you win”</li>\n<li>“Insanity is doing the same thing over and over and expecting different results”</li>\n<li>“Military genius is the man who can do the average thing when everyone else is losing his mind”</li>\n<li>“The only thing necessary for the triumph of evil is for good men to do nothing”</li>\n<li>“If you’re going through hell, keep going”</li>\n<li>“There are two wolves”</li>\n<li>“Elementary, my dear Watson”</li>\n</ul>\n<p>I, at least, am sensitive to these things.</p>",
+      "date_published": "2026-12-02T11:00:00.000Z",
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-41448fabe318/",
+      "url": "https://some-rando-dev.github.io/posts/p-41448fabe318/",
+      "content_text": "If you cannot connect the dots between the USA in world politics today and something like the Roman Empire in the New Testament, I don't think you're going to like this ride, and you should probably stop.\n\n![A red stop sign](/media/p-41448fabe318/stop-sign.png)",
+      "content_html": "<p>If you cannot connect the dots between the USA in world politics today and something like the Roman Empire in the New Testament, I don’t think you’re going to like this ride, and you should probably stop.</p>\n<p><img src=\"/media/p-41448fabe318/stop-sign.png\" alt=\"A red stop sign\"></p>",
+      "date_published": "2026-12-01T23:00:00.000Z",
+      "tags": [
+        "meta",
+        "politics",
+        "religion"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-839f7f223ee2/",
+      "url": "https://some-rando-dev.github.io/posts/p-839f7f223ee2/",
+      "content_text": "Movement builder seeks community organizer for strategic transgressions of cultural norms",
+      "content_html": "<p>Movement builder seeks community organizer for strategic transgressions of cultural norms</p>",
+      "date_published": "2026-12-01T13:00:16.918Z",
+      "tags": [
+        "romance",
+        "politics"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-41a904de1532/",
+      "url": "https://some-rando-dev.github.io/posts/p-41a904de1532/",
+      "content_text": "I design [slaughterhouses](https://youtu.be/CTAud5O7Qqk?is=dPvl9gR3qRk4PU1y) for a living, as God intended.\n\n(h/t Temple Grandin)",
+      "content_html": "<p>I design <a href=\"https://youtu.be/CTAud5O7Qqk?is=dPvl9gR3qRk4PU1y\">slaughterhouses</a> for a living, as God intended.</p>\n<p>(h/t Temple Grandin)</p>",
+      "date_published": "2026-11-30T23:00:00.000Z",
+      "tags": [
+        "autism",
+        "music"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-87b96952c102/",
+      "url": "https://some-rando-dev.github.io/posts/p-87b96952c102/",
+      "content_text": "I guess [42](https://knowyourmeme.com/memes/the-answer-to-life-the-universe-and-everything) really did become [Six Seven](https://knowyourmeme.com/memes/67-meme-six-seven).\n\n(6 times 7 equals 42.)",
+      "content_html": "<p>I guess <a href=\"https://knowyourmeme.com/memes/the-answer-to-life-the-universe-and-everything\">42</a> really did become <a href=\"https://knowyourmeme.com/memes/67-meme-six-seven\">Six Seven</a>.</p>\n<p>(6 times 7 equals 42.)</p>",
+      "date_published": "2026-11-30T11:00:00.000Z",
+      "tags": [
+        "memes",
+        "books"
+      ]
+    }
+  ]
+}
