@@ -1,0 +1,243 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "The Name's The Thing",
+  "home_page_url": "https://some-rando-dev.github.io",
+  "feed_url": "https://some-rando-dev.github.io/feed.json",
+  "items": [
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-82b796f269de/",
+      "url": "https://some-rando-dev.github.io/posts/p-82b796f269de/",
+      "title": "How Do I Live With Myself?",
+      "content_text": "This title is likely to be one in a recurring series, because I am a guilt-ridden individual (taking the safe route while seeking to be a better person), but also because I'm trying to address a subject for which I believe there is no clean answer: LLM-based chatbot (\"artificial intelligence\") usage.\n\nOn one side, profound loathing of AI from a journalist whose work I admire. On the other side, I have spent the last year using AI to generate code for me, embracing it more quickly than coworkers - though using AI became a job requirement a few months ago anyway.\n\nI am honestly not too bothered about it yet. I settled on a metaphor long ago that people using software I helped build take my code for granted, and that is as it should be - like water or other utilities. So it didn't take much digging for me to conclude that my work is more a matter of promises made and kept, \"word is bond\", and so on. It always was a bit precious and privileged to emotionally invest in writing code by hand - it enabled a whole lot of bullshit.\n\nI trust the chatbot to edit and rewrite my work communications. I have tried letting chatbots mediate how I write creatively. I haven't written a vision statement and used it to have a chatbot edit these posts. But I did compose this post in Gmail, and took its suggestions on rephrasing, in ways that seem mostly like clear improvements on my phrasing. This level of AI usage might eat at me eventually, but it doesn't yet.\n\nChatbots aren't neutral or objective - I stopped seeking writing feedback from a chatbot after it started defending billionaires. That said, I find it offensive and backward that a teacher can say \"don't feed your lecture notes into Claude\". Regardless of how much you justifiably hate AI, you should still practice some form of [harm reduction](https://harmreduction.org/about-us/principles-of-harm-reduction/) , and talking to a chatbot about some baseline document you've fed it is, based on my last year of professional experience, a reliable and effective way to learn.\n\nI fall back to a lens of disability and accessibility. There is no doubt in my mind that studies finding that AI use makes one dumber point at something real. It's also a technology built on copyright violation, which I at least mildly care about (even if I think information being free on the Internet makes such things largely laughable). I just can't believe that being able to successfully do the code-generation part of my job with a broken hand via speech-to-text is entirely a bad thing.\n\nCome back to mindfulness at the end of the day - don't [try to be a cult leader](https://en.wikipedia.org/wiki/The_Work_of_Art_in_the_Age_of_Mechanical_Reproduction#Value:_cult_and_exhibition). Even if that's an even more popular profession than usual these days, see again my point about the Internet.",
+      "content_html": "<p>This title is likely to be one in a recurring series, because I am a guilt-ridden individual (taking the safe route while seeking to be a better person), but also because I’m trying to address a subject for which I believe there is no clean answer: LLM-based chatbot (“artificial intelligence”) usage.</p>\n<p>On one side, profound loathing of AI from a journalist whose work I admire. On the other side, I have spent the last year using AI to generate code for me, embracing it more quickly than coworkers - though using AI became a job requirement a few months ago anyway.</p>\n<p>I am honestly not too bothered about it yet. I settled on a metaphor long ago that people using software I helped build take my code for granted, and that is as it should be - like water or other utilities. So it didn’t take much digging for me to conclude that my work is more a matter of promises made and kept, “word is bond”, and so on. It always was a bit precious and privileged to emotionally invest in writing code by hand - it enabled a whole lot of bullshit.</p>\n<p>I trust the chatbot to edit and rewrite my work communications. I have tried letting chatbots mediate how I write creatively. I haven’t written a vision statement and used it to have a chatbot edit these posts. But I did compose this post in Gmail, and took its suggestions on rephrasing, in ways that seem mostly like clear improvements on my phrasing. This level of AI usage might eat at me eventually, but it doesn’t yet.</p>\n<p>Chatbots aren’t neutral or objective - I stopped seeking writing feedback from a chatbot after it started defending billionaires. That said, I find it offensive and backward that a teacher can say “don’t feed your lecture notes into Claude”. Regardless of how much you justifiably hate AI, you should still practice some form of <a href=\"https://harmreduction.org/about-us/principles-of-harm-reduction/\">harm reduction</a> , and talking to a chatbot about some baseline document you’ve fed it is, based on my last year of professional experience, a reliable and effective way to learn.</p>\n<p>I fall back to a lens of disability and accessibility. There is no doubt in my mind that studies finding that AI use makes one dumber point at something real. It’s also a technology built on copyright violation, which I at least mildly care about (even if I think information being free on the Internet makes such things largely laughable). I just can’t believe that being able to successfully do the code-generation part of my job with a broken hand via speech-to-text is entirely a bad thing.</p>\n<p>Come back to mindfulness at the end of the day - don’t <a href=\"https://en.wikipedia.org/wiki/The_Work_of_Art_in_the_Age_of_Mechanical_Reproduction#Value:_cult_and_exhibition\">try to be a cult leader</a>. Even if that’s an even more popular profession than usual these days, see again my point about the Internet.</p>",
+      "date_published": "2026-12-12T17:00:00.000Z",
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-b41f7f64d631/",
+      "url": "https://some-rando-dev.github.io/posts/p-b41f7f64d631/",
+      "content_text": "Preview of Saturday: I have absolutely no idea what to say about being in school and writing essays while the chatbots are aggressively marketed. That clearly sucks to navigate.\n\nI would tell and teach my child to write by hand, but the idea that other people care about your ethics seems hard to prove in this day and age.\n\nAnd I think that's more the fault of the Internet than the chatbots, though the chatbots have made it significantly worse.\n\n[Just try not to be this soft, I guess.](https://www.youtube.com/watch?v=4RjWTEqJiMI)",
+      "content_html": "<p>Preview of Saturday: I have absolutely no idea what to say about being in school and writing essays while the chatbots are aggressively marketed. That clearly sucks to navigate.</p>\n<p>I would tell and teach my child to write by hand, but the idea that other people care about your ethics seems hard to prove in this day and age.</p>\n<p>And I think that’s more the fault of the Internet than the chatbots, though the chatbots have made it significantly worse.</p>\n<p><a href=\"https://www.youtube.com/watch?v=4RjWTEqJiMI\">Just try not to be this soft, I guess.</a></p>",
+      "date_published": "2026-12-11T23:00:00.000Z",
+      "tags": [
+        "tech",
+        "writing"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-cf0df3b0b01b/",
+      "url": "https://some-rando-dev.github.io/posts/p-cf0df3b0b01b/",
+      "content_text": "IDK. It's hard to know when I'm just basically saying shit that I think is deep but is just me talking while being smart.\n\nDo I have anything useful to say about \"AI\"? Probably.\n\nAm I actually going to be able to narrow it down to the useful parts? I have no idea.\n\nAt the end of the day, I'm mostly working to rest well at night, knowing that no one is going to try to put me on a pedestal and try to make me into an influential, powerful person.\n\nIn the way they want.\n\nI guess not everyone feels like they get treated like Jesus on a regular-enough basis. That might be just a me thing.\n\nI don't get no disrespect.",
+      "content_html": "<p>IDK. It’s hard to know when I’m just basically saying shit that I think is deep but is just me talking while being smart.</p>\n<p>Do I have anything useful to say about “AI”? Probably.</p>\n<p>Am I actually going to be able to narrow it down to the useful parts? I have no idea.</p>\n<p>At the end of the day, I’m mostly working to rest well at night, knowing that no one is going to try to put me on a pedestal and try to make me into an influential, powerful person.</p>\n<p>In the way they want.</p>\n<p>I guess not everyone feels like they get treated like Jesus on a regular-enough basis. That might be just a me thing.</p>\n<p>I don’t get no disrespect.</p>",
+      "date_published": "2026-12-11T11:00:00.000Z",
+      "tags": [
+        "tech",
+        "insecurity"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-e6ea74d274b3/",
+      "url": "https://some-rando-dev.github.io/posts/p-e6ea74d274b3/",
+      "content_text": "There's a difference between bullshitting (evil, sometimes necessary) and operating in uncertainty.\n\nI feel this heavily when working in tech now that developers use slot machines all day.\n\nI can get things done by providing my context to someone outside my team. Which means copying and pasting stuff from a chatbot.\n\nI guess you could see this as lazy, or parasitic on other people actually knowing things, but I see it as being useful and creating scaffolds of \"stuff I could understand, but don't need to\".",
+      "content_html": "<p>There’s a difference between bullshitting (evil, sometimes necessary) and operating in uncertainty.</p>\n<p>I feel this heavily when working in tech now that developers use slot machines all day.</p>\n<p>I can get things done by providing my context to someone outside my team. Which means copying and pasting stuff from a chatbot.</p>\n<p>I guess you could see this as lazy, or parasitic on other people actually knowing things, but I see it as being useful and creating scaffolds of “stuff I could understand, but don’t need to”.</p>",
+      "date_published": "2026-12-10T23:00:00.000Z",
+      "tags": [
+        "work",
+        "tech"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-d31377a3f9b8/",
+      "url": "https://some-rando-dev.github.io/posts/p-d31377a3f9b8/",
+      "content_text": "What is love\n\nBaby don't hurt me\n\nDon't hurt me no more\n\n(Why do I think this is a meaningful post? I have my reasons.)\n\n[Link](https://youtu.be/HEXWRTEbj1I?is=LTP6pR0qqNzcNJ2U)",
+      "content_html": "<p>What is love</p>\n<p>Baby don’t hurt me</p>\n<p>Don’t hurt me no more</p>\n<p>(Why do I think this is a meaningful post? I have my reasons.)</p>\n<p><a href=\"https://youtu.be/HEXWRTEbj1I?is=LTP6pR0qqNzcNJ2U\">Link</a></p>",
+      "date_published": "2026-12-10T11:00:00.000Z",
+      "tags": [
+        "music",
+        "romance"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-3041f7ae4aeb/",
+      "url": "https://some-rando-dev.github.io/posts/p-3041f7ae4aeb/",
+      "content_text": "It is pretty amazing that technological bubbles are just a thing we all live with.\n\nPeople want to be associated with ***the future***, even when there's no meaningful experience to be gained by it. And so trillions gets invested in AI when better deals are available in less exciting ways.\n\nI wish I could say that this was capitalism's fault, but it's not. It's the same phenomenon of human nature that meant tens of millions starved to death under socialism.\n\nIf anything, I would say the Internet is a leading forcd in making rich and powerful people less responsive to reality.\n\n[Expect catastrophe in this lifetime.](https://www.theclimatebrink.com/p/the-first-month-above-2c)",
+      "content_html": "<p>It is pretty amazing that technological bubbles are just a thing we all live with.</p>\n<p>People want to be associated with <em><strong>the future</strong></em>, even when there’s no meaningful experience to be gained by it. And so trillions gets invested in AI when better deals are available in less exciting ways.</p>\n<p>I wish I could say that this was capitalism’s fault, but it’s not. It’s the same phenomenon of human nature that meant tens of millions starved to death under socialism.</p>\n<p>If anything, I would say the Internet is a leading forcd in making rich and powerful people less responsive to reality.</p>\n<p><a href=\"https://www.theclimatebrink.com/p/the-first-month-above-2c\">Expect catastrophe in this lifetime.</a></p>",
+      "date_published": "2026-12-09T23:00:00.000Z",
+      "tags": [
+        "tech",
+        "politics"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-3a5a2f16436d/",
+      "url": "https://some-rando-dev.github.io/posts/p-3a5a2f16436d/",
+      "content_text": "I can be magnanimous about rich people saying rude and evil things in part because I believe that they will face some public humiliation and ill fortune soon.\n\nI use the \"AI\" for work and it's been transformative in the past year, but seriously, it takes being a numbers guy to comprehend just how bad an economic bubble we are living in.\n\nIt's gonna be epic and terrible and [unprecedented.](https://en.wikipedia.org/wiki/Black_swan_theory?wprov=sfla1)\n\nThis is me killing time trying to build an addition to my ark before the flood comes.",
+      "content_html": "<p>I can be magnanimous about rich people saying rude and evil things in part because I believe that they will face some public humiliation and ill fortune soon.</p>\n<p>I use the “AI” for work and it’s been transformative in the past year, but seriously, it takes being a numbers guy to comprehend just how bad an economic bubble we are living in.</p>\n<p>It’s gonna be epic and terrible and <a href=\"https://en.wikipedia.org/wiki/Black_swan_theory?wprov=sfla1\">unprecedented.</a></p>\n<p>This is me killing time trying to build an addition to my ark before the flood comes.</p>",
+      "date_published": "2026-12-09T11:00:00.000Z",
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-66429ca27b7a/",
+      "url": "https://some-rando-dev.github.io/posts/p-66429ca27b7a/",
+      "content_text": "But politics is not something to focus on. As I saw last night, posting about politics is mostly catharsis. I could also compare it to spices in cooking - a little goes a long way.\n\nIt's nice, and depressing, to be on the right side of history. But most current events coverage, whether mainstream or one wack job who's about to get banned, is kind of designed to fuck with you and distract you.\n\nI at least find that my higher self aspires to treating following current events as almost a vice. At least until I have the [spoons](https://en.wikipedia.org/wiki/Spoon_theory?wprov=sfla1) to actually do something about objectionable scenarios I learn about.\n\nI guess it's my own \"as little as possible\", to quote Andreessen.",
+      "content_html": "<p>But politics is not something to focus on. As I saw last night, posting about politics is mostly catharsis. I could also compare it to spices in cooking - a little goes a long way.</p>\n<p>It’s nice, and depressing, to be on the right side of history. But most current events coverage, whether mainstream or one wack job who’s about to get banned, is kind of designed to fuck with you and distract you.</p>\n<p>I at least find that my higher self aspires to treating following current events as almost a vice. At least until I have the <a href=\"https://en.wikipedia.org/wiki/Spoon_theory?wprov=sfla1\">spoons</a> to actually do something about objectionable scenarios I learn about.</p>\n<p>I guess it’s my own “as little as possible”, to quote Andreessen.</p>",
+      "date_published": "2026-12-08T23:00:00.000Z",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-642390925cfb/",
+      "url": "https://some-rando-dev.github.io/posts/p-642390925cfb/",
+      "content_text": "It's worth taking a moment to my using the term \"fascist\" to refer to a guy like Marc Andreessen.\n\nI use the term liberally because it has been broadly relevant for Republican politics for pretty much my entire life.\n\nRemember Newt Gingrich.\n\nRemember Bush v. Gore.\n\nThis isn't to say that there's venom behind every usage I make of the term.\n\nIt just happens to be an accurate label for almost any sufficiently dishonest or stupid conservative person or idea in the Internet age.\n\nBold take: [Nazis are bad and we should target them, actually, while we still can.](https://youtu.be/zvgZtdmyKlI?is=E2GMF_LuYup4ve3M)",
+      "content_html": "<p>It’s worth taking a moment to my using the term “fascist” to refer to a guy like Marc Andreessen.</p>\n<p>I use the term liberally because it has been broadly relevant for Republican politics for pretty much my entire life.</p>\n<p>Remember Newt Gingrich.</p>\n<p>Remember Bush v. Gore.</p>\n<p>This isn’t to say that there’s venom behind every usage I make of the term.</p>\n<p>It just happens to be an accurate label for almost any sufficiently dishonest or stupid conservative person or idea in the Internet age.</p>\n<p>Bold take: <a href=\"https://youtu.be/zvgZtdmyKlI?is=E2GMF_LuYup4ve3M\">Nazis are bad and we should target them, actually, while we still can.</a></p>",
+      "date_published": "2026-12-08T11:00:00.000Z",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-d6d1dd51542c/",
+      "url": "https://some-rando-dev.github.io/posts/p-d6d1dd51542c/",
+      "content_text": "In my customized, algorithm-designed corner of YouTube, here was the minor fuss about [a culture-war-involved tech investor bragging about \"no introspection.\"](https://www.youtube.com/shorts/b6Zw50f5jJk)\n\nThis is a fascist (all action, all the time) cult leader \"owning the libs.\" See also [\"reality-based community.\"](https://en.wikipedia.org/wiki/Reality-based_community)  But.\n\nThis is a similar type of reaction to Law of Attraction type shit. And critiquing Freud can be a perfectly good time to be had by all.\n\n(I guess comparing this man's ideology to crystals chatter could be seen as disrespectful of him. That's the point/I don't care.)\n\nFull disclosure: I interrupted meditation to start this post.",
+      "content_html": "<p>In my customized, algorithm-designed corner of YouTube, here was the minor fuss about <a href=\"https://www.youtube.com/shorts/b6Zw50f5jJk\">a culture-war-involved tech investor bragging about “no introspection.”</a></p>\n<p>This is a fascist (all action, all the time) cult leader “owning the libs.” See also <a href=\"https://en.wikipedia.org/wiki/Reality-based_community\">“reality-based community.”</a>  But.</p>\n<p>This is a similar type of reaction to Law of Attraction type shit. And critiquing Freud can be a perfectly good time to be had by all.</p>\n<p>(I guess comparing this man’s ideology to crystals chatter could be seen as disrespectful of him. That’s the point/I don’t care.)</p>\n<p>Full disclosure: I interrupted meditation to start this post.</p>",
+      "date_published": "2026-12-07T23:00:00.000Z",
+      "tags": [
+        "tech",
+        "psychology"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-0ebec80c601d/",
+      "url": "https://some-rando-dev.github.io/posts/p-0ebec80c601d/",
+      "content_text": "The latest AI BS is that they're going to break encryption with it.\n\n1. Not an expert (one crypto course in college), but confident that it's not gonna happen. \n2. This, like all AI BS stories, is happening because the cultists and grifters need a justification for why the tech should continue to be funded.\n3. Actually affordably cracking relevant encryption would be catastrophic for society. Profit would be the least of our concerns. It would be an immediate global arms race if anyone made any real progress.\n\n![A New Yorker comic of people around a campfire, with the dialogue, \"Yes, the planet got destroyed. But for a beautiful moment in time we created a lot of value for shareholders.\"](/media/p-0ebec80c601d/shareholder-value.png)\n\nIn conclusion: hate them for this.",
+      "content_html": "<p>The latest AI BS is that they’re going to break encryption with it.</p>\n<ol>\n<li>Not an expert (one crypto course in college), but confident that it’s not gonna happen.</li>\n<li>This, like all AI BS stories, is happening because the cultists and grifters need a justification for why the tech should continue to be funded.</li>\n<li>Actually affordably cracking relevant encryption would be catastrophic for society. Profit would be the least of our concerns. It would be an immediate global arms race if anyone made any real progress.</li>\n</ol>\n<p><img src=\"/media/p-0ebec80c601d/shareholder-value.png\" alt=\"A New Yorker comic of people around a campfire, with the dialogue, &#x22;Yes, the planet got destroyed. But for a beautiful moment in time we created a lot of value for shareholders.&#x22;\"></p>\n<p>In conclusion: hate them for this.</p>",
+      "date_published": "2026-12-07T11:00:00.000Z",
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-485e9a21734b/",
+      "url": "https://some-rando-dev.github.io/posts/p-485e9a21734b/",
+      "title": "The AI Bubble",
+      "content_text": "Let me start by explaining the joke from [the Monday PM post](link). \n\nI compare my job making corporate computer applications to Temple Grandin, a famously autistic person, who is known for her work redesigning slaughterhouses to lessen panic and discord among the herd. The point of the comparison was to point at the unusual application of empathy without naming it as such - Temple redesigned the meat “manufacturing” workflows to create more peaceful lambs to the slaughter. Presumably, this innovative result occurred because she couldn’t help imagining what it was like to be one more so than others, and was thereby motivated to make their deaths more peaceful in ways that also produced a financial benefit. \n\nThe point of the post is to compare the plight of the worker to livestock, in that my empathy for a user of the applications I build is similar to how Temple must have felt about the animals, and the reality that my architectural improvements to company processes may make things worse for workers. I was willing to be a bit hard to follow in the original post in order to forgive myself for finding creative fulfillment in my labor.\n\n(I know very little about Temple Grandin and I am not doing research about her for the sake of this post.)\n\nSo: I have unusual contexts in which I experience empathy and compassion, in a way I identify as stereotypically autistic. And I feel conflicted over whether my labor actually makes the world a better place. See also my love for a [movie](https://en.wikipedia.org/wiki/Amen.) about a German WWII scientist trying to work within the system until he finds out what they’re actually doing with the chemical agent.\n\n![Are We the Baddies is a line from a sketch by the British comedy show That Mitchell and Webb Look in which two men play Nazis who realize they're the \"bad guys\" of World War II. The line has been used as a reaction image to situations where a person who identifies with a cause or group realizes their aims may not be good.](/media/p-485e9a21734b/are-we-the-baddies.jpg)\n\nWhat does this have to do with the AI bubble?\n\nIn a word, everything.\n\n[They not like us.](https://www.youtube.com/watch?v=20TAkcy3aBY&t=193s)",
+      "content_html": "<p>Let me start by explaining the joke from <a href=\"link\">the Monday PM post</a>.</p>\n<p>I compare my job making corporate computer applications to Temple Grandin, a famously autistic person, who is known for her work redesigning slaughterhouses to lessen panic and discord among the herd. The point of the comparison was to point at the unusual application of empathy without naming it as such - Temple redesigned the meat “manufacturing” workflows to create more peaceful lambs to the slaughter. Presumably, this innovative result occurred because she couldn’t help imagining what it was like to be one more so than others, and was thereby motivated to make their deaths more peaceful in ways that also produced a financial benefit.</p>\n<p>The point of the post is to compare the plight of the worker to livestock, in that my empathy for a user of the applications I build is similar to how Temple must have felt about the animals, and the reality that my architectural improvements to company processes may make things worse for workers. I was willing to be a bit hard to follow in the original post in order to forgive myself for finding creative fulfillment in my labor.</p>\n<p>(I know very little about Temple Grandin and I am not doing research about her for the sake of this post.)</p>\n<p>So: I have unusual contexts in which I experience empathy and compassion, in a way I identify as stereotypically autistic. And I feel conflicted over whether my labor actually makes the world a better place. See also my love for a <a href=\"https://en.wikipedia.org/wiki/Amen.\">movie</a> about a German WWII scientist trying to work within the system until he finds out what they’re actually doing with the chemical agent.</p>\n<p><img src=\"/media/p-485e9a21734b/are-we-the-baddies.jpg\" alt=\"Are We the Baddies is a line from a sketch by the British comedy show That Mitchell and Webb Look in which two men play Nazis who realize they&#x27;re the &#x22;bad guys&#x22; of World War II. The line has been used as a reaction image to situations where a person who identifies with a cause or group realizes their aims may not be good.\"></p>\n<p>What does this have to do with the AI bubble?</p>\n<p>In a word, everything.</p>\n<p><a href=\"https://www.youtube.com/watch?v=20TAkcy3aBY&#x26;t=193s\">They not like us.</a></p>",
+      "date_published": "2026-12-05T17:00:00.000Z",
+      "tags": [
+        "autism",
+        "tech",
+        "nazis",
+        "economics"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-06bbd4f8d6fa/",
+      "url": "https://some-rando-dev.github.io/posts/p-06bbd4f8d6fa/",
+      "content_text": "Now that I've spent the money ($20 in tokens) and invested the time (8-10 hours) to have a working blog just the way I want it and with a digital assistant to send my posts to, the rest is [bookkeeping](https://thefactbase.com/bookkeeper-and-bookkeeping-are-the-only-2-words-in-the-english-language-with-three-consecutive-double-letters/).\n\n[Meatspace](https://www.howtogeek.com/726083/what-does-meatspace-mean/). The final frontier.",
+      "content_html": "<p>Now that I’ve spent the money ($20 in tokens) and invested the time (8-10 hours) to have a working blog just the way I want it and with a digital assistant to send my posts to, the rest is <a href=\"https://thefactbase.com/bookkeeper-and-bookkeeping-are-the-only-2-words-in-the-english-language-with-three-consecutive-double-letters/\">bookkeeping</a>.</p>\n<p><a href=\"https://www.howtogeek.com/726083/what-does-meatspace-mean/\">Meatspace</a>. The final frontier.</p>",
+      "date_published": "2026-12-04T23:00:00.000Z",
+      "tags": [
+        "meta"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-29ab7fb1ce64/",
+      "url": "https://some-rando-dev.github.io/posts/p-29ab7fb1ce64/",
+      "content_text": "Friday!\n\nWhat is even my life now.\n\nI'm a formerly crazy person who's no longer a code craftsman.\n\nI'm still worth the money they pay me... (more than, seize the means of production)\n\nBut hot damn does it feel like I do nothing of substance at work anymore. Throws me for a fucking loop when I'm off the clock.\n\nSetting this blog up was me trying to remember what grinding feels like.\n\nWriting it helps me not have my idle hands turn to sin, crime, and [insurrection](https://www.youtube.com/watch?v=kvmasW_glUQ) out of boredom.\n\nOm mani padme hum and all that",
+      "content_html": "<p>Friday!</p>\n<p>What is even my life now.</p>\n<p>I’m a formerly crazy person who’s no longer a code craftsman.</p>\n<p>I’m still worth the money they pay me… (more than, seize the means of production)</p>\n<p>But hot damn does it feel like I do nothing of substance at work anymore. Throws me for a fucking loop when I’m off the clock.</p>\n<p>Setting this blog up was me trying to remember what grinding feels like.</p>\n<p>Writing it helps me not have my idle hands turn to sin, crime, and <a href=\"https://www.youtube.com/watch?v=kvmasW_glUQ\">insurrection</a> out of boredom.</p>\n<p>Om mani padme hum and all that</p>",
+      "date_published": "2026-12-04T11:00:00.000Z",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-41769d83665e/",
+      "url": "https://some-rando-dev.github.io/posts/p-41769d83665e/",
+      "content_text": "You know the annotated music website Genius?\n\nIt was originally RapGenius.\n\nAs a genius, I find this scenario [a little bit racist](https://youtu.be/RovF1zsDoeM?is=6PTX1D70QvnDgtus).",
+      "content_html": "<p>You know the annotated music website Genius?</p>\n<p>It was originally RapGenius.</p>\n<p>As a genius, I find this scenario <a href=\"https://youtu.be/RovF1zsDoeM?is=6PTX1D70QvnDgtus\">a little bit racist</a>.</p>",
+      "date_published": "2026-12-03T23:00:00.000Z",
+      "tags": [
+        "music",
+        "racism"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-7872a5d73135/",
+      "url": "https://some-rando-dev.github.io/posts/p-7872a5d73135/",
+      "content_text": "Dare to be cringe.",
+      "content_html": "<p>Dare to be cringe.</p>",
+      "date_published": "2026-12-03T11:00:00.000Z"
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-be902518cf12/",
+      "url": "https://some-rando-dev.github.io/posts/p-be902518cf12/",
+      "content_text": "How I write is a choice.\n\nMy natural writing style generally makes people go, \"Is that AI?\"\n\nFor this blog, I choose to write tersely on weekdays, and let my hair down a little on Saturdays.\n\n(On Sundays, I rest.)",
+      "content_html": "<p>How I write is a choice.</p>\n<p>My natural writing style generally makes people go, “Is that AI?”</p>\n<p>For this blog, I choose to write tersely on weekdays, and let my hair down a little on Saturdays.</p>\n<p>(On Sundays, I rest.)</p>",
+      "date_published": "2026-12-02T23:00:00.000Z",
+      "tags": [
+        "meta",
+        "writing"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-4beb5eacf2f2/",
+      "url": "https://some-rando-dev.github.io/posts/p-4beb5eacf2f2/",
+      "content_text": "What to do about misattributed quotes? \n\n- \"May you live in interesting times\"\n- \"First they ignore you, then they laugh at you, then they fight you, then you win\"\n- \"Insanity is doing the same thing over and over and expecting different results\"\n- \"Military genius is the man who can do the average thing when everyone else is losing his mind\"\n- \"The only thing necessary for the triumph of evil is for good men to do nothing\"\n- \"If you’re going through hell, keep going\"\n- \"There are two wolves\"\n- \"Elementary, my dear Watson\"\n\nI, at least, am sensitive to these things.",
+      "content_html": "<p>What to do about misattributed quotes?</p>\n<ul>\n<li>“May you live in interesting times”</li>\n<li>“First they ignore you, then they laugh at you, then they fight you, then you win”</li>\n<li>“Insanity is doing the same thing over and over and expecting different results”</li>\n<li>“Military genius is the man who can do the average thing when everyone else is losing his mind”</li>\n<li>“The only thing necessary for the triumph of evil is for good men to do nothing”</li>\n<li>“If you’re going through hell, keep going”</li>\n<li>“There are two wolves”</li>\n<li>“Elementary, my dear Watson”</li>\n</ul>\n<p>I, at least, am sensitive to these things.</p>",
+      "date_published": "2026-12-02T11:00:00.000Z",
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-41448fabe318/",
+      "url": "https://some-rando-dev.github.io/posts/p-41448fabe318/",
+      "content_text": "If you cannot connect the dots between the USA in world politics today and something like the Roman Empire in the New Testament, I don't think you're going to like this ride, and you should probably stop.\n\n![A red stop sign](/media/p-41448fabe318/stop-sign.png)",
+      "content_html": "<p>If you cannot connect the dots between the USA in world politics today and something like the Roman Empire in the New Testament, I don’t think you’re going to like this ride, and you should probably stop.</p>\n<p><img src=\"/media/p-41448fabe318/stop-sign.png\" alt=\"A red stop sign\"></p>",
+      "date_published": "2026-12-01T23:00:00.000Z",
+      "tags": [
+        "meta",
+        "politics",
+        "religion"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-839f7f223ee2/",
+      "url": "https://some-rando-dev.github.io/posts/p-839f7f223ee2/",
+      "content_text": "Movement builder seeks community organizer for strategic transgressions of cultural norms",
+      "content_html": "<p>Movement builder seeks community organizer for strategic transgressions of cultural norms</p>",
+      "date_published": "2026-12-01T13:00:16.918Z",
+      "tags": [
+        "romance",
+        "politics"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-41a904de1532/",
+      "url": "https://some-rando-dev.github.io/posts/p-41a904de1532/",
+      "content_text": "I design [slaughterhouses](https://youtu.be/CTAud5O7Qqk?is=dPvl9gR3qRk4PU1y) for a living, as God intended.\n\n(h/t Temple Grandin)",
+      "content_html": "<p>I design <a href=\"https://youtu.be/CTAud5O7Qqk?is=dPvl9gR3qRk4PU1y\">slaughterhouses</a> for a living, as God intended.</p>\n<p>(h/t Temple Grandin)</p>",
+      "date_published": "2026-11-30T23:00:00.000Z",
+      "tags": [
+        "autism",
+        "music"
+      ]
+    },
+    {
+      "id": "https://some-rando-dev.github.io/posts/p-87b96952c102/",
+      "url": "https://some-rando-dev.github.io/posts/p-87b96952c102/",
+      "content_text": "I guess [42](https://knowyourmeme.com/memes/the-answer-to-life-the-universe-and-everything) really did become [Six Seven](https://knowyourmeme.com/memes/67-meme-six-seven).\n\n(6 times 7 equals 42.)",
+      "content_html": "<p>I guess <a href=\"https://knowyourmeme.com/memes/the-answer-to-life-the-universe-and-everything\">42</a> really did become <a href=\"https://knowyourmeme.com/memes/67-meme-six-seven\">Six Seven</a>.</p>\n<p>(6 times 7 equals 42.)</p>",
+      "date_published": "2026-11-30T11:00:00.000Z",
+      "tags": [
+        "memes",
+        "books"
+      ]
+    }
+  ]
+}
